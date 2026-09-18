@@ -1,5 +1,3 @@
-# 📄 Documento de Requisitos del Producto (PRD)
-
 | Parámetro | Detalle |
 | :--- | :--- |
 | **Proyecto** | Sistema de Predicción de Demanda Turística y Precios Dinámicos |
